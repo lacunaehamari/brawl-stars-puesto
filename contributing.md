@@ -157,6 +157,6 @@ nada" cuando en realidad nunca reinició.
 
 ---
 
-*Brawl Stars · Actualizado 2026-12-22 · Compartido bajo licencia MIT*
+*Brawl Stars · Actualizado 2026-12-23 · Compartido bajo licencia MIT*
 
-<!-- rev 2026-12-22 -->
+<!-- rev 2026-12-23 -->
